@@ -21,7 +21,7 @@ I am currently building reproducible public portfolio projects in flood-risk, gr
 HEC-RAS · HEC-HMS · reservoir routing · flood-frequency analysis · design hydrographs
 
 **Groundwater & Seepage**  
-FEFLOW · MODFLOW 6 · FloPy · PEST++ · pyEMU · Richards-equation seepage
+FEFLOW · MODFLOW 6 · FloPy · PEST++ · Richards-equation seepage
 
 **Programming & GIS**  
 Python · NumPy · Pandas · SciPy · GeoPandas · Rasterio · xarray · QGIS · ArcGIS Pro
@@ -34,6 +34,5 @@ Python · NumPy · Pandas · SciPy · GeoPandas · Rasterio · xarray · QGIS ·
 
 ## Contact
 
-- LinkedIn: add-your-link-here
-- Google Scholar: add-your-link-here
-- Email: rachit.soni@unimore.it
+- LinkedIn: https://www.linkedin.com/in/rachit-soni-a4b80022a/
+- Email: rachit.soni@unimore.it , rasocivil18@gmail.com
